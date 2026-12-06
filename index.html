@@ -89,7 +89,7 @@
     const resourceLayers = {};
 
     Object.keys(iconFiles).forEach(resource => {
-      resourceLayers[resource] = L.layerGroup().addTo(map);
+      resourceLayers[resource] = L.layerGroup();
     });
 
     fetch('assets/data/resources.geojson')
@@ -205,6 +205,8 @@ fetch('assets/data/roads.geojson')
 // Слой морских путей
 const seaRoadLayer = L.layerGroup().addTo(map);
 
+// Слой варваров
+const barbarianLayer = L.layerGroup();
 fetch('assets/data/sea_roads.geojson')
   .then(response => {
     if (!response.ok) {
@@ -227,6 +229,34 @@ fetch('assets/data/sea_roads.geojson')
     alert('Ошибка загрузки морских путей.');
   });
 
+// Загрузка расположения варваров
+fetch('assets/data/barbarians.geojson')
+  .then(response => {
+    if (!response.ok) {
+      throw new Error('Не удалось загрузить barbarians.geojson');
+    }
+    return response.json();
+  })
+  .then(data => {
+   
+L.geoJSON(data, {
+  pointToLayer: (feature, latlng) => {
+    const barbarianIcon = L.icon({
+      iconUrl: 'assets/icons/' + encodeURIComponent('barbarians.png'),
+      iconSize: [45, 45],
+      iconAnchor: [22, 22]
+    });
+
+    return L.marker(latlng, { icon: barbarianIcon });
+  }
+}).addTo(barbarianLayer);
+
+  })
+  .catch(error => {
+    console.error(error);
+    alert('Ошибка загрузки варваров.');
+  });
+
 const overlays = {};
 
 Object.keys(resourceLayers).forEach(resource => {
@@ -236,6 +266,7 @@ Object.keys(resourceLayers).forEach(resource => {
 overlays['Города'] = cityLayer;
 overlays['Сухопутные дороги'] = roadLayer;
 overlays['Морские пути'] = seaRoadLayer;
+overlays['Варвары'] = barbarianLayer;
     L.control.layers(null, overlays, {
       collapsed: false
     }).addTo(map);

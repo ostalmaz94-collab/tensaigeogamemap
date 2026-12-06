@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "barbarians",
+"features": [
+{"type":"Feature","properties":{"fid":1,"Type":null},"geometry":{"type":"Point","coordinates":[1935.311718782859771,-547.183142682872813]}},
+{"type":"Feature","properties":{"fid":2,"Type":null},"geometry":{"type":"Point","coordinates":[1519.45415447418145,-524.760915994770244]}},
+{"type":"Feature","properties":{"fid":3,"Type":null},"geometry":{"type":"Point","coordinates":[1794.500135181574478,-403.680891879015576]}},
+{"type":"Feature","properties":{"fid":4,"Type":null},"geometry":{"type":"Point","coordinates":[1861.916296757137161,-935.685590432066078]}},
+{"type":"Feature","properties":{"fid":5,"Type":null},"geometry":{"type":"Point","coordinates":[1644.495438638168025,-1369.705158358107838]}},
+{"type":"Feature","properties":{"fid":6,"Type":null},"geometry":{"type":"Point","coordinates":[2307.819644827874981,-2293.127194129804138]}},
+{"type":"Feature","properties":{"fid":7,"Type":null},"geometry":{"type":"Point","coordinates":[3375.491338959696805,-624.465084001200239]}},
+{"type":"Feature","properties":{"fid":8,"Type":null},"geometry":{"type":"Point","coordinates":[3444.813389803748123,-540.830178454577208]}},
+{"type":"Feature","properties":{"fid":9,"Type":null},"geometry":{"type":"Point","coordinates":[3361.701669546514495,-606.751524917599113]}},
+{"type":"Feature","properties":{"fid":10,"Type":null},"geometry":{"type":"Point","coordinates":[3865.715955117246722,-326.09998753818013]}},
+{"type":"Feature","properties":{"fid":11,"Type":null},"geometry":{"type":"Point","coordinates":[4933.013945470936051,-370.047551846861325]}},
+{"type":"Feature","properties":{"fid":12,"Type":null},"geometry":{"type":"Point","coordinates":[4569.026465567403648,-666.319907152325072]}},
+{"type":"Feature","properties":{"fid":13,"Type":null},"geometry":{"type":"Point","coordinates":[4499.517562834285854,-702.942877409559514]}}
+]
+}

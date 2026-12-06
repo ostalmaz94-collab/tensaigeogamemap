@@ -1,7 +1,9 @@
 {
 "type": "FeatureCollection",
-"name": "resources",
+"name": "resources_new",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3660.742203440864614,-615.829780696086118]}},
 {"type":"Feature","properties":{"fid":2,"id":1,"civilization":"Англия","region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[3437.730717650758379,-658.558801821609563]}},
 {"type":"Feature","properties":{"fid":3,"id":1,"civilization":"Англия","region":"1","resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3355.291603329151712,-616.272821922112257]}},
 {"type":"Feature","properties":{"fid":4,"id":1,"civilization":"Англия","region":"1","resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3447.37488850503405,-627.864373429650414]}},
@@ -177,6 +179,19 @@
 {"type":"Feature","properties":{"fid":174,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[5954.557930276400839,-1003.592923994983153]}},
 {"type":"Feature","properties":{"fid":175,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[5971.017933417104359,-1000.810951633174113]}},
 {"type":"Feature","properties":{"fid":176,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[6045.250229271374337,-948.648969849254968]}},
-{"type":"Feature","properties":{"fid":177,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[6019.19242148243211,-877.894139447244811]}}
+{"type":"Feature","properties":{"fid":177,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[6019.19242148243211,-877.894139447244811]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3821.434828038934029,-668.073568879365553]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3631.219604968195654,-681.153201114092212]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3749.309998858870131,-675.173940663931489]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Золотая руда"},"geometry":{"type":"Point","coordinates":[3710.81850971096037,-598.190962368111968]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[1403.45650174105981,-808.177861332386783]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[1455.326586146204818,-730.746438502805177]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[1839.045625535270347,-924.922921621774435]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[1611.534765406655424,-740.01429220055411]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[1754.140127142989286,-986.658785769683959]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[2162.2246528664582,-1982.504613743953087]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[2279.866602223370137,-2211.659770496363308]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[3719.448296355191815,-673.2707974256341]}},
+{"type":"Feature","properties":{"fid":null,"id":null,"civilization":null,"region":null,"resource":"Камень"},"geometry":{"type":"Point","coordinates":[3737.498188839115755,-666.618870174830363]}}
 ]
 }
